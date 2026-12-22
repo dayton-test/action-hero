@@ -38,7 +38,7 @@ jobs:
       - name: Load secrets from 1Password
         uses: 1Password/load-secrets-action@v5
         with:
-        export-env: true
+          export-env: true
         env:
           OP_WORKLOAD_ID: "CSELNGGVTBDNFHZGOKZHZAUNYY"
           OP_ENVIRONMENT_ID: "fgdc4tlm75j2wza5a77m46mrxi"
