@@ -42,6 +42,6 @@ jobs:
         env:
           OP_WORKLOAD_ID: "CSELNGGVTBDNFHZGOKZHZAUNYY"
           OP_ENVIRONMENT_ID: "fgdc4tlm75j2wza5a77m46mrxi"
-          OP_INTEGRATION_KEY: ${{ secrets.OP_INTEGRATION_KEY }
+          OP_INTEGRATION_KEY: ${{ secrets.OP_INTEGRATION_KEY }}
       - name: Echo a var from env
         run: echo $secret
