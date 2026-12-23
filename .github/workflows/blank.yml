@@ -45,7 +45,7 @@ jobs:
         env:
           OP_OIDC_AUDIENCE: "api.b5test.com"
           OP_WORKLOAD_ID: "CSELNGGVTBDNFHZGOKZHZAUNYY"
-          OP_ENVIRONMENT_ID: "fgdc4tlm75j2wza5a77m46mrxi"
+          OP_ENVIRONMENT_ID: "i2575xykaozmhpvot2nxdb36oy"
           OP_INTEGRATION_KEY: ${{ secrets.OP_INTEGRATION_KEY }}
       - name: Echo a var from env
         run: echo ${{ env.secret }}
